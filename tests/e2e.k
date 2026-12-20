@@ -8,5 +8,7 @@ fn main() {
     let zero = perf_counters::read_counter(1000, 1000, 2000, 2100);
     assert(!zero.ok && zero.rc == 1);
     assert(perf_counters::counters_diagnostic(zero.rc) == "regressed hardware counter or zero elapsed cycles");
+    let e1 = perf_counters::read_counter(-1, 100, 0, 100);
+    assert(!e1.ok && e1.rc == 1);
     print("E2E OK");
 }
