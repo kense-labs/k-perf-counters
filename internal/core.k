@@ -1,0 +1,7 @@
+namespace core;
+
+import std;
+
+fn ipc_milli(dinstr: i64, dcycles: i64) -> i64 {
+    return (dinstr * 1000) / dcycles;
+}

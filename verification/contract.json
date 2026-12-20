@@ -1,0 +1,8 @@
+{
+  "scope": "硬件性能计数器（PMU）差值读取器，拒绝计数器回退与零周期，计算定点 IPC（每周期指令数 x1000）。",
+  "domain": "起止周期数与起止指令数共 36 组 PMU 差值与 IPC 计算。",
+  "mutant": [
+    "    if end_cycles <= start_cycles || end_instr < start_instr {",
+    "    if end_cycles < start_cycles || end_instr < start_instr {"
+  ]
+}
