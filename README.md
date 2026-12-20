@@ -1,6 +1,6 @@
 # k-perf-counters
 
-K1187 · 硬件计数器读取 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1187 · 硬件计数器读取 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 硬件性能计数器（PMU）差值读取器，拒绝计数器回退与零周期，计算定点 IPC（每周期指令数 x1000）。
 
@@ -11,7 +11,7 @@ K1187 · 硬件计数器读取 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import perf_counters;`：
 
 ```sh
-k add kense-labs/k-perf-counters --version "^0.1.0"
+k add kense-labs/k-perf-counters --version "^0.1.1"
 k lock
 k audit
 ```
