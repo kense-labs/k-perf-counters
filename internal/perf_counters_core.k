@@ -1,4 +1,4 @@
-namespace core;
+namespace perf_counters_core;
 
 import std;
 

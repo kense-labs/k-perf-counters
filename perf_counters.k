@@ -1,7 +1,7 @@
 namespace perf_counters;
 
 import std;
-import .internal.core;
+import .internal.perf_counters_core;
 
 struct PmuDelta {
     ok:           bool = false,
@@ -25,5 +25,5 @@ fn read_counter(start_cycles: i64, end_cycles: i64, start_instr: i64, end_instr:
     }
     let dc = end_cycles - start_cycles;
     let di = end_instr - start_instr;
-    return PmuDelta { ok: true, rc: 0, cycles: dc, instructions: di, ipc_milli: core::ipc_milli(di, dc) };
+    return PmuDelta { ok: true, rc: 0, cycles: dc, instructions: di, ipc_milli: perf_counters_core::ipc_milli(di, dc) };
 }
