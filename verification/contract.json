@@ -3,6 +3,6 @@
   "domain": "起止周期数与起止指令数共 36 组 PMU 差值与 IPC 计算。",
   "mutant": [
     "    if end_cycles <= start_cycles || end_instr < start_instr {",
-    "    if end_cycles < start_cycles || end_instr < start_instr {"
+    "    if end_cycles <= start_cycles {"
   ]
 }
