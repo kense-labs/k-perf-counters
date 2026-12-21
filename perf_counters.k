@@ -11,12 +11,12 @@ struct PmuDelta {
     ipc_milli:    i64  = 0,
 }
 
-fn counters_diagnostic(rc: i64) -> const u8[:] {
+inline fn counters_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "regressed hardware counter or zero elapsed cycles";
 }
 
-fn read_counter(start_cycles: i64, end_cycles: i64, start_instr: i64, end_instr: i64) -> PmuDelta {
+inline fn read_counter(start_cycles: i64, end_cycles: i64, start_instr: i64, end_instr: i64) -> PmuDelta {
     if start_cycles < 0 || start_instr < 0 {
         return PmuDelta { ok: false, rc: 1, .. };
     }
